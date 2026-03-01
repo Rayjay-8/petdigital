@@ -1,0 +1,32 @@
+{
+  "name": "petos",
+  "version": "1.0.0",
+  "description": "Seu pet digital que vive no desktop Linux",
+  "email": "rayua@gmai.com",
+  "main": "main.js",
+
+  "author": {
+    "name": "Ray Arruda",
+    "email": "contato@caw.agency"
+  },
+
+  "homepage": "https://www.caw.agency",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --linux"
+  },
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^24.0.0"
+  },
+  "build": {
+    "appId": "com.petos.app",
+    "productName": "PetOS",
+    "icon": "build/icon.png",
+    "linux": {
+      "target": ["AppImage"],
+      "category": "Game",
+      "maintainer": "Ray Arruda <contato@caw.agency>"
+    }
+  }
+}
